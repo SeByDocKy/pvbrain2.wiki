@@ -1,7 +1,5 @@
 ![IMG_3917-2](https://github.com/SeByDocKy/pvbrain2/assets/82636574/550d954e-dd91-4fb5-95bf-fa37be141d11)
 
-### Seen on the different areas of the map :
-
 - BME280
 - CANBUS
   - CAN output
