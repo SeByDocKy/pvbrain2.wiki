@@ -13,7 +13,7 @@
   - I2C 0 Socket
   - I2C 1 Socket
 - Onboard LED
-  - [Bicolor LED ou two LED Socket](https://github.com/SeByDocKy/pvbrain2/wiki/Bicolor-LED-ou-two-LED-Socket)
+  - [Bicolor LED or two LED Socket](https://github.com/SeByDocKy/pvbrain2/wiki/Bicolor-LED-ou-two-LED-Socket)
 - Optocouplor Output
 - Physical UART Output
 - RJ-45 Output
@@ -27,8 +27,8 @@
 - SX1509 GPIO Extender
 - WEIKAI UART Extender
   - WEIKAI UART Output
-  - WK2168 ou WK2132 0 Socket
-  - WK2168 ou WK2132 1 Socket
+  - WK2168 or WK2132 0 Socket
+  - WK2168 or WK2132 1 Socket
   - WEIKAI Converter Socket
 
 ![IMG_3918-2](https://github.com/SeByDocKy/pvbrain2/assets/82636574/63e93eab-dc39-4424-922a-758a7f207fe7)
