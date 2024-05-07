@@ -15,7 +15,7 @@ Once the voltages have been correctly adjusted and/or controlled, the different 
 * [Dallas](https://github.com/SeByDocKy/pvbrain2/wiki/DALLAS)
 * [DC Input](https://github.com/SeByDocKy/pvbrain2/wiki/DC-Input)
 * [DC Output](https://github.com/SeByDocKy/pvbrain2/wiki/DC-Output)
-* [Onboard LED](https://github.com/SeByDocKy/pvbrain2/wiki/Bicolor-LED-ou-two-LED-Socket)
+* [Onboard LED](https://github.com/SeByDocKy/pvbrain2/wiki/Bicolor-LED-or-two-LED-Socket)
 * RJ45 ports
 * SX1509
 * WK2168
