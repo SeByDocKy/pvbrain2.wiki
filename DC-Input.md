@@ -11,7 +11,7 @@ The 12V input is directly connected to the 12V to 5V step down without fuses.
 > [!TIP]
 > I also recommend installing a switch to easily disconnect all power from the card.
 
-**F9** is the **5V** fuse, using a 2A (10W) fuse is sufficient.
+**F9** is the **5V** fuse, using a 2A fuse is sufficient.
 
 **F8** is the step down fuse **5V to 3V3**, a 1A fuse is sufficient.
 
