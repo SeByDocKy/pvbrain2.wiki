@@ -5,3 +5,4 @@
 ### How to use:
  - [BME280](https://github.com/SeByDocKy/pvbrain2/wiki/BME280)
  - [DC Input](https://github.com/SeByDocKy/pvbrain2/wiki/DC-Input)
+### <sub>[![Google Docs BOM](https://img.shields.io/badge/Google_Docs_BOM-_-black?logo=google&style=social)](https://docs.google.com/spreadsheets/d/e/2PACX-1vQqTCFvosqLe3oL8kCYauC0Lip-PFoYXdSaXtiM5O0mfbqNR286LAmPG_ngkzn3vveCUbP-QugC6HAZ/pubhtml#)</sub>
