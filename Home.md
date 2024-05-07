@@ -6,7 +6,7 @@
 > Also, find all BOM <sup>_(Aliexpress and Amzon links)_</sup> and some extra information in this <sub>[![Google Docs](https://img.shields.io/badge/Google_Docs-_-black?logo=google&style=social)](https://docs.google.com/spreadsheets/d/e/2PACX-1vQqTCFvosqLe3oL8kCYauC0Lip-PFoYXdSaXtiM5O0mfbqNR286LAmPG_ngkzn3vveCUbP-QugC6HAZ/pubhtml#)</sub> <sup>_(in French)_</sup>.
 
 ### What to do first ?
-When receiving the card, if you have chosen to receive the pre-soldered card, **do not plug any module**.
+When receiving the card, if you have chosen to receive the pre-soldered card, **do not plug any module**.<br/>
 Started by installing the fuses, then adjusting the steps downs *if necessary* starting with 5V, then 3V3
 Once the voltages have been correctly adjusted and/or controlled, the different modules and the ESP can be plugged.
 
