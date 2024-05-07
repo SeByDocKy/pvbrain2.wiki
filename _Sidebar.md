@@ -7,4 +7,5 @@
  - [Dallas](https://github.com/SeByDocKy/pvbrain2/wiki/DALLAS)
  - [DC Input](https://github.com/SeByDocKy/pvbrain2/wiki/DC-Input)
  - [DC Output](https://github.com/SeByDocKy/pvbrain2/wiki/DC-Output)
+ - [Onboard LED](https://github.com/SeByDocKy/pvbrain2/wiki/Bicolor-LED-ou-two-LED-Socket)
 ### <sub>[![Google Docs BOM](https://img.shields.io/badge/Google_Docs_BOM-_-black?logo=google&style=social)](https://docs.google.com/spreadsheets/d/e/2PACX-1vQqTCFvosqLe3oL8kCYauC0Lip-PFoYXdSaXtiM5O0mfbqNR286LAmPG_ngkzn3vveCUbP-QugC6HAZ/pubhtml#)</sub>
