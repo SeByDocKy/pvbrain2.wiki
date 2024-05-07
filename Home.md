@@ -11,6 +11,7 @@ Once the voltages have been correctly adjusted and/or controlled, the different 
 
 ### How to Use:
 * [BME280](https://github.com/SeByDocKy/pvbrain2/wiki/BME280)
+* [DC Input](https://github.com/SeByDocKy/pvbrain2/wiki/DC-Input)
 * RJ45 ports
 * SX1509
 * WK2168
