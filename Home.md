@@ -2,10 +2,10 @@
 ![IMG_3917-2](https://github.com/SeByDocKy/pvbrain2/assets/82636574/550d954e-dd91-4fb5-95bf-fa37be141d11)
 
 ### The PCB tour :
-- [Seen on the different areas of the map](https://github.com/SeByDocKy/pvbrain2/tree/main/pictures).
+- [Seen on the different areas of the map](../Seen-on-the-different-areas-of-the-map).
 
 ### What to do first ?
-When receiving the card, **do not plug any module**.
+When receiving the card, if you have chosen to receive the pre-soldered card, **do not plug any module**.
 Started by installing the fuses, then adjusting the steps downs *if necessary* starting with 5V, then 3V3
 Once the voltages have been correctly adjusted and/or controlled, the different modules and the ESP can be plugged.
 
