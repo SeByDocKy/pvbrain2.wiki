@@ -2,7 +2,7 @@
 ![IMG_3917-2](https://github.com/SeByDocKy/pvbrain2/assets/82636574/550d954e-dd91-4fb5-95bf-fa37be141d11)
 
 ### The PCB tour :
-- [Seen on the different areas of the map](../Seen-on-the-different-areas-of-the-map).
+- [Seen on the different areas of the map](../wiki/Seen-on-the-different-areas-of-the-map).
 
 ### What to do first ?
 When receiving the card, if you have chosen to receive the pre-soldered card, **do not plug any module**.
