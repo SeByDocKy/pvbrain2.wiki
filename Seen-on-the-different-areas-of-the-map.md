@@ -5,7 +5,7 @@
   - CAN output
   - MCP2515
   - TJA1051 or SN65HVD230
-- DALLAS
+- [Dallas](https://github.com/SeByDocKy/pvbrain2/wiki/DALLAS)
 - [DC Input](https://github.com/SeByDocKy/pvbrain2/wiki/DC-Input)
 - [DC Output](https://github.com/SeByDocKy/pvbrain2/wiki/DC-Output)
 - ESP32 S3 DevKitC-1 Socket
