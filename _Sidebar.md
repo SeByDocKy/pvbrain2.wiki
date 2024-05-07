@@ -4,3 +4,4 @@
 ### [What to do first ?](https://github.com/SeByDocKy/pvbrain2/wiki#what-to-do-first-)
 ### How to use:
  - [BME280](https://github.com/SeByDocKy/pvbrain2/wiki/BME280)
+ - [DC Input](https://github.com/SeByDocKy/pvbrain2/wiki/DC-Input)
