@@ -6,7 +6,7 @@
   - MCP2515
   - TJA1051 or SN65HVD230
 - DALLAS
-- DC Input
+- [DC Input](https://github.com/SeByDocKy/pvbrain2/wiki/DC-Input)
 - DC Output
 - ESP32 S3 DevKitC-1 Socket
 - I2c Output
