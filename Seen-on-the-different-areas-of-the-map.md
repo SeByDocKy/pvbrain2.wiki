@@ -13,7 +13,7 @@
   - I2C 0 Socket
   - I2C 1 Socket
 - Onboard LED
-  - Bicolor LED ou two LED Socket
+  - [Bicolor LED ou two LED Socket](https://github.com/SeByDocKy/pvbrain2/wiki/Bicolor-LED-ou-two-LED-Socket)
 - Optocouplor Output
 - Physical UART Output
 - RJ-45 Output
