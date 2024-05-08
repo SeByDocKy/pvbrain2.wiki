@@ -57,7 +57,7 @@ In this example, the SX1509 is at address **`0x3F`**:
 | <img src="https://github.com/SeByDocKy/pvbrain2/assets/82636574/e5370a73-2848-405f-b11b-cdeb7cafb273" width="400" /> |
 | :-----------------------: |
 > [!IMPORTANT]
-> After your soldering, make sure using a multimeter in continuity mode that it is not connected to GND.<br/>
+> After your soldering, make sure using a [multimeter](https://s.click.aliexpress.com/e/_DEW4rMR) in continuity mode that it is not connected to GND.<br/>
 > If the connection to GND is still present, cut the track that connects it again and retest for continuity.
 
 **Good to know :**
