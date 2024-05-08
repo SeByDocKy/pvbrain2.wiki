@@ -16,8 +16,8 @@ Once the voltages have been correctly adjusted and/or controlled, the different 
 * [DC Input](https://github.com/SeByDocKy/pvbrain2/wiki/DC-Input)
 * [DC Output](https://github.com/SeByDocKy/pvbrain2/wiki/DC-Output)
 * [Onboard LED](https://github.com/SeByDocKy/pvbrain2/wiki/Bicolor-LED-or-two-LED-Socket)
+* [SX1509 GPIO Extender](https://github.com/SeByDocKy/pvbrain2/wiki/SX1509-GPIO-Extender)
 * RJ45 ports
-* SX1509
 * WK2168
 * MCP2515
 * UART JST-XH outputs
