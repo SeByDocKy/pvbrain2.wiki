@@ -24,7 +24,7 @@
 - SPI Output
   - SPI 0 Socket
   - SPI 1 Socket
-- SX1509 GPIO Extender
+- [SX1509 GPIO Extender](https://github.com/SeByDocKy/pvbrain2/wiki/SX1509-GPIO-Extender)
 - WEIKAI UART Extender
   - WEIKAI UART Output
   - WK2168 or WK2132 0 Socket
