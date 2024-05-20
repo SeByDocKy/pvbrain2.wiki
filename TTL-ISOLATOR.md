@@ -1,20 +1,19 @@
-For increased protection of the different sensors, a mini isolation card has been created.
+For a better electrical protection of any UART devices plugged into the PVbrain2, a mini-isolation card has been created.
 
 | <img src="https://github.com/SeByDocKy/pvbrain2/blob/main/hardware/module_uart_isolator/uart_isolator_3d_view.png" width="250" /> |
 | :-----------------------: |
-It is placed at the level of the UART locations of the main card.
+It can be placed to any of the 8 locations of the main card.
 | <img src="https://github.com/SeByDocKy/pvbrain2/blob/main/pictures/pvbrain_view_wk2168_output.png" width="300" /> |
-
 
 Two choices are possible for the power supply of the second part of the isolation chip.
 
 > [!IMPORTANT]
-it will necessarily be necessary to place a Jumper otherwise nothing will work
+it will be necessarily to place at least one jumper onto the card otherwise nothing will work
 
 - Choice 1:
- The sensor does not have voltage (5V or 3V3) EX: JKBMS
+ **The sensor does not have voltage (5V or 3V3)** (eg. JKBMS)
 
-it can therefore be connected to the JST XH 2.5 terminal blocks at the bottom of the card (in the same location as the chosen UART).
+It can therefore be connected to a JST XH 2.5 terminal blocks at the bottom of the card (correspondly to the chosen UART).
 
 | <img src="https://github.com/SeByDocKy/pvbrain2/blob/main/pictures/pvbrain_view_uart_output.png" width="600" /> |
 
@@ -27,7 +26,7 @@ And placed a jumper as in the image below.
 
 
 - Choice 2:
-The sensor has voltage (5V or 3V3) EX: SMARTSHUNT VICTRON.
+**The sensor has voltage (5V or 3V3)** (eg. SMARTSHUNT VICTRON)
 
 It must therefore be connected to the JST PH 2.0mm terminal blocks on this insulator.
 
