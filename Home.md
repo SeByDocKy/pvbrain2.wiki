@@ -28,7 +28,7 @@ Once the voltages have been correctly adjusted and/or controlled, the different 
 * WK2168
 * MCP2515
 * UART JST-XH outputs
-* TTL ISOLATOR
+* [TTL ISOLATOR](https://github.com/SeByDocKy/pvbrain2/wiki/TTL-ISOLATOR)
 
 *********************************************************************************************************
 
