@@ -28,7 +28,7 @@ And placed a jumper as in the image below.
 - Choice 2:
 **The sensor has voltage (5V or 3V3)** (eg. SMARTSHUNT VICTRON)
 
-It must therefore be connected to the JST PH 2.0mm terminal blocks on this insulator.
+**It must therefore be connected to the JST PH 2.0mm terminal blocks on this insulator**.
 
 
 All you have to do is connect the 5V or 3V3> to the 5V pin then TX>TX RX>RX and GND>GND. (the TX>RX crossover is done on the PVBRAIN board)
@@ -38,7 +38,7 @@ And placed a jumper like in the image below.
 | <img src="https://github.com/SeByDocKy/pvbrain2/blob/main/pictures/pvbrain_view_isolator_Victron.png" width="500" /> |
 
 
-A 3rd choice is possible for sensors that need a power supply Ex: Pzem004t V3
+**A 3rd choice is possible for sensors that need a power supply** (eg. Pzem004t V3)
 
 
 You will need a double jumper or shunt the 3 pins as below
