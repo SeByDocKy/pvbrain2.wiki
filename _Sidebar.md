@@ -9,6 +9,7 @@
  - [DC Output](https://github.com/SeByDocKy/pvbrain2/wiki/DC-Output)
  - [Onboard LED](https://github.com/SeByDocKy/pvbrain2/wiki/Bicolor-LED-or-two-LED-Socket)
  - [SX1509 GPIO Extender](https://github.com/SeByDocKy/pvbrain2/wiki/SX1509-GPIO-Extender)
+ - [TTL ISOLATOR](https://github.com/SeByDocKy/pvbrain2/wiki/TTL-ISOLATOR)
 ### [How to install the Software](https://github.com/SeByDocKy/pvbrain2/wiki#how-to-install-the-esphome-software)
 ### [See also](https://github.com/SeByDocKy/pvbrain2/wiki#see-also)
 
