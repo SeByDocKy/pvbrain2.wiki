@@ -46,9 +46,7 @@ You will need a double jumper or shunt the 3 pins as below
 
 | <img src="https://github.com/SeByDocKy/pvbrain2/blob/main/pictures/pvbrain_view_isolator_pzem.png" width="500" /> |
 
-it can therefore be connected to the JST XH 2.5 terminal blocks at the bottom of the card (in the same location as the chosen UART).
-
-| <img src="https://github.com/SeByDocKy/pvbrain2/blob/main/pictures/pvbrain_view_uart_output.png" width="600" /> |
+It must therefore be connected to the JST PH 2.0mm terminal blocks on this insulator.
 
 All you need to do is connect TX>TX RX>RX and GND>GND. (the TX>RX crossover is done on the PVBRAIN board)
 
