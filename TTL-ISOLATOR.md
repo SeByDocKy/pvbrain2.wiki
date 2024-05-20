@@ -50,7 +50,7 @@ It must therefore be connected to the JST PH 2.0mm terminal blocks on this insul
 All you need to do is connect 5V>3v3 of sensor TX>TX RX>RX and GND>GND. (the TX>RX crossover is done on the PVBRAIN board)
 
 > [!IMPORTANT]
-The DC/DC isolation module only outputs a voltage of 3V3,the sensor will only be supplied with 3V3 and must not consume more than 1A
+The DC/DC isolation module outputs only 3V3/1A to power the sensor connected with
 
 
 
