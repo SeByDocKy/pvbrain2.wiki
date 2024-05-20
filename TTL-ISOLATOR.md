@@ -46,6 +46,15 @@ You will need a double jumper or shunt the 3 pins as below
 
 | <img src="https://github.com/SeByDocKy/pvbrain2/blob/main/pictures/pvbrain_view_isolator_pzem.png" width="500" /> |
 
+it can therefore be connected to the JST XH 2.5 terminal blocks at the bottom of the card (in the same location as the chosen UART).
+
+| <img src="https://github.com/SeByDocKy/pvbrain2/blob/main/pictures/pvbrain_view_uart_output.png" width="600" /> |
+
+All you need to do is connect TX>TX RX>RX and GND>GND. (the TX>RX crossover is done on the PVBRAIN board)
+
+> [!IMPORTANT]
+The DC/DC isolation module only outputs a voltage of 3V3,the sensor will only be supplied with 3V3
+
 
 
 
