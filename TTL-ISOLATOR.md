@@ -1,4 +1,4 @@
-For a better electrical protection of any UART devices plugged into the PVbrain2, a mini-isolation card has been created.
+For a better electrical protection of any UART TTL devices plugged into the PVbrain2, a mini-isolation card has been created.
 
 | <img src="https://github.com/SeByDocKy/pvbrain2/blob/main/hardware/module_uart_isolator/uart_isolator_3d_view.png" width="250" /> |
 | :-----------------------: |
