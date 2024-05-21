@@ -2,7 +2,7 @@ For a better electrical protection of any UART TTL devices plugged into the PVbr
 
 | <img src="https://github.com/SeByDocKy/pvbrain2/blob/main/hardware/module_uart_isolator/uart_isolator_3d_view.png" width="250" /> |
 | :-----------------------: |
-It can be placed to any of the 8 locations of the main card.
+It can be placed to any of the 8 below UART locations, numeroted UART0 up to UART7 on the board (need to be plugged into the external pin's columns as the isolated RS232 module, it shares the same footprint).
 | <img src="https://github.com/SeByDocKy/pvbrain2/blob/main/pictures/pvbrain_view_wk2168_output.png" width="300" /> |
 
 Two choices are possible for the power supply of the second part of the isolation chip.
