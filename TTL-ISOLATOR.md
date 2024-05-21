@@ -17,9 +17,9 @@ It can therefore be connected thanks to a JST XH 2.5 plug at the bottom of the c
 
 | <img src="https://github.com/SeByDocKy/pvbrain2/blob/main/pictures/pvbrain_view_uart_output.png" width="600" /> |
 
-a) All you need to do is to wire TX(device)<>TX(isolator), RX(device)>RX(isolator) and GND(device)>GND(isolator) (the TX>RX crossover is done in practice into the PVBRAIN2 board)
+a) All you need to do is to wire TX(device)<>TX(isolator), RX(device)>RX(isolator) and GND(device)>GND(isolator). The TX<>RX crossover is done directly in practice via the PVBRAIN2 board
 
-b) And placed a jumper as in the image below.
+b) And placed a jumper as depicted below.
 
 | <img src="https://github.com/SeByDocKy/pvbrain2/blob/main/pictures/pvbrain_view_isolator_jkbms.png" width="500" /> |
 
