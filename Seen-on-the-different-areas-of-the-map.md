@@ -30,5 +30,9 @@
   - WK2168 or WK2132 0 Socket
   - WK2168 or WK2132 1 Socket
   - WEIKAI Converter Socket
+    - RS232 Converter
+    - RS485 Converter
+    - Shunt UART Direct (TTL to TTL)
+    - [TTL Isolator](https://github.com/SeByDocKy/pvbrain2/wiki/TTL-ISOLATOR)
 
 ![IMG_3918-2](https://github.com/SeByDocKy/pvbrain2/assets/82636574/63e93eab-dc39-4424-922a-758a7f207fe7)
