@@ -51,7 +51,7 @@ And placed a jumper as depicted below:
 
 All you have to do is connect the `5V or 3V3`.
 - To the 5V pin then `TX-->TX`, `RX-->RX` and `GND-->GND`.
-- The TX>RX crossover is done on the PVBRAIN board)
+- The `TX<-->RX` crossover is done on the PVBRAIN board.
 
 And placed a jumper like in the image below:
 
@@ -70,7 +70,7 @@ You will need a double jumper or shunt the 3 pins as below:
 It must therefore be connected to the JST PH 2.0mm terminal blocks on this insulator.
 
 All you need to do is connect `5V-->3v3` of sensor `TX-->TX`, `RX-->RX` and `GND-->GND`. 
-- The TX>RX crossover is done on the PVBRAIN board.
+- The `TX<-->RX` crossover is done on the PVBRAIN board.
 
 <br/>
 
