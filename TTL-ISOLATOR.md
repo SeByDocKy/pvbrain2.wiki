@@ -17,9 +17,9 @@ Two choices are possible for the power supply of the second part of the isolatio
 it will be necessarily to place at least one jumper onto the card otherwise nothing will work
 
 ### Choice 1:
-The sensor does **not have** voltage `5V or 3V3` (eg. JKBMS)
+The sensor does **not have** voltage `5V or 3V3` (eg. [JKBMS](https://s.click.aliexpress.com/e/_DEhOiiT))
 
-It can therefore be connected thanks to a JST XH 2.5 plug at the bottom of the card (correspondly to the chosen UART).
+It can therefore be connected thanks to a [JST XH 2.5](https://s.click.aliexpress.com/e/_DFD76FX) plug at the bottom of the card (correspondly to the chosen UART).
 
 | <img src="https://github.com/SeByDocKy/pvbrain2/blob/main/pictures/pvbrain_view_uart_output.png" width="600" /> |
 | :-----------------------: |
@@ -45,9 +45,9 @@ And placed a jumper as depicted below:
 | :-----------------------: |
 
 ### Choice 2:
-**The sensor has voltage (5V or 3V3)** (eg. SMARTSHUNT VICTRON)
+**The sensor has voltage (5V or 3V3)** (eg. [SMARTSHUNT VICTRON](https://amzn.to/4bz6YEY))
 
-**It must therefore be connected to the JST PH 2.0mm terminal blocks on this insulator**.
+**It must therefore be connected to the [JST PH 2.0mm](https://s.click.aliexpress.com/e/_DlzXwAj) terminal blocks on this insulator**.
 
 All you have to do is connect the `5V or 3V3`.
 - To the 5V pin then `TX-->TX`, `RX-->RX` and `GND-->GND`.
@@ -67,7 +67,7 @@ You will need a double jumper or shunt the 3 pins as below:
 | <img src="https://github.com/SeByDocKy/pvbrain2/blob/main/pictures/pvbrain_view_isolator_pzem.png" width="600" /> |
 | :-----------------------: |
 
-It must therefore be connected to the JST PH 2.0mm terminal blocks on this insulator.
+It must therefore be connected to the [JST PH 2.0mm](https://s.click.aliexpress.com/e/_DlzXwAj) terminal blocks on this insulator.
 
 All you need to do is connect `5V-->3v3` of sensor `TX-->TX`, `RX-->RX` and `GND-->GND`. 
 - The `TX<-->RX` crossover is done on the PVBRAIN board.
