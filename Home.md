@@ -25,7 +25,7 @@ Once the voltages have been correctly adjusted and/or controlled, the different 
 * [Onboard LED](https://github.com/SeByDocKy/pvbrain2/wiki/Bicolor-LED-or-two-LED-Socket)
 * [SX1509 GPIO Extender](https://github.com/SeByDocKy/pvbrain2/wiki/SX1509-GPIO-Extender)
 * RJ45 ports
-* WK2168
+* [WK2168](https://github.com/SeByDocKy/pvbrain2/wiki/WK2168)
 * MCP2515
 * UART JST-XH outputs
 * [TTL ISOLATOR](https://github.com/SeByDocKy/pvbrain2/wiki/TTL-ISOLATOR)
