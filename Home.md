@@ -88,7 +88,7 @@ __Dummy procedure (for newbabies) :__
 *********************************************************************************************************
 
 ### See also:
-| **Release PVbrain 2 Youtube Live event:** | **Presentation of the Project, the PCB and Addons cards by Dackara:** |
+| **Release PVbrain 2 Youtube Live event:** | **Presentation of the Project, PCB and Addons by Dackara:** |
 | :-----------------------: | :-----------------------: |
 | [![youtube_live](https://github.com/SeByDocKy/pvbrain2/assets/82636574/b1cb5f1d-b5ad-48e0-927c-dcc7093ea610)](https://www.youtube.com/watch?v=e8uBhS54MFE) | [![youtube_dackara](https://github.com/user-attachments/assets/36b95eb4-e71f-4392-b056-08350e7bf3b9)](https://youtu.be/0FxQcrgmYuU) |
 > _Video in French._  <br/>
